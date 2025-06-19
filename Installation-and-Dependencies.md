@@ -1,4 +1,3 @@
-# Installation and Dependencies
 This page outlines how to install the FastGxC package and its required dependencies.
 
 FastGxC is implemented in R and supports optional integration with Python (for TensorQTL). Make sure all required libraries are installed before using any FastGxC functionality.
