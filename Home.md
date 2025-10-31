@@ -29,15 +29,11 @@ This step prepares the data for eQTL mapping by separating global from tissue/ce
 ## [4. eQTL Mapping](https://github.com/BalliuLab/FastGxC/wiki/4.-eQTL-Mapping)
 
 Use `eQTL_mapping_step()` to identify SNP–gene associations.  
-FastGxC supports both **MatrixEQTL** and **TensorQTL** for mapping on either the shared or specific expression components. Run once for shared and loop over contexts for specific mappings.
+FastGxC uses **MatrixEQTL** to map shared and specific eQTLs. Run this function once for shared, and loop over contexts for specific mappings.
 
 ---
 
 ## [5. Multiple Testing Correction](https://github.com/BalliuLab/FastGxC/wiki/5.-Multiple-Testing-Correction)
 
 Use `treeQTL_step()` to adjust for multiple testing across all contexts, genes, and SNPs.  
-FastGxC supports both 3-level and 4-level FDR correction using the **TreeQTL** package. You can also use other post-processing tools like `mashR`.
-
----
-
-If you still have questions, check the individual step pages above or the [README](https://github.com/BalliuLab/FastGxC/blob/main/README.md) for more detail.
+FastGxC supports both 3-level and 4-level FDR correction using the **TreeQTL** package.
