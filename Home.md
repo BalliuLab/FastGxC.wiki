@@ -15,7 +15,7 @@ Install the FastGxC R package using `devtools::install_github("BalliuLab/FastGxC
 ## [2. Simulate Data](https://github.com/BalliuLab/FastGxC/wiki/2.-Simulate-Data)
 
 Use `simulate_data()` to generate synthetic data for testing the pipeline.  
-The function outputs SNPs, gene locations, expression data across multiple contexts, and everything needed for decomposition and eQTL mapping. Great for testing or demos.
+The function generates genotype and expression data as well as SNP and gene location files required for FastGxC eQTL mapping.
 
 ---
 
