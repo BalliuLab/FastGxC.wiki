@@ -8,8 +8,7 @@ FastGxC consists of five main steps:
 
 ## [1. Installation & Dependencies](https://github.com/BalliuLab/FastGxC/wiki/1.-Installation-and-Dependencies)
 
-Install the FastGxC R package using `devtools::install_github("BalliuLab/FastGxC")`.  
-This page lists all required R packages, such as `MatrixEQTL`, `data.table`, `TreeQTL`, and more. Make sure everything is installed and loaded before running any FastGxC functions.
+Install the FastGxC R package using `devtools::install_github("BalliuLab/FastGxC")`.
 
 ---
 
